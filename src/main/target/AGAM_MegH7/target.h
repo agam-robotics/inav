@@ -41,6 +41,8 @@
 
 // *************** UARTs ***************************
 #define USE_VCP
+#define USB_DETECT_PIN          PE2
+#define USE_USB_DETECT
 
 #define USE_UART1                       // GPS
 #define UART1_TX_PIN            PA9
