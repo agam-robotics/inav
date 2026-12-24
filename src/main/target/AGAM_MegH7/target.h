@@ -74,6 +74,12 @@
 
 #define SERIAL_PORT_COUNT       8
 
+// *************** DroneCAN ************************
+#define USE_DRONECAN
+#define CAN1_RX                 PD0
+#define CAN1_TX                 PD1
+
+
 // *************** SPI *****************************
 #define USE_SPI
 
